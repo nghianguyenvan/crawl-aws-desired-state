@@ -1,0 +1,21 @@
+# AWS Account ID from environment or CLI
+aws_account_id = "YOUR_ACCOUNT_ID"  # Replace with: aws sts get-caller-identity --query Account --output text
+
+# AWS Region
+aws_region = "us-east-1"
+
+# Environment
+environment = "dev"
+
+# Project name
+project_name = "drift-analyzer"
+
+# Optional: Custom bucket name (leave empty to auto-generate)
+# drift_bucket_name = "my-custom-drift-analyzer-bucket"
+
+# Lambda configuration
+lambda_timeout     = 300  # 5 minutes
+lambda_memory_size = 512  # MB
+
+# Schedule: Daily at 1 AM UTC
+schedule_expression = "cron(0 1 * * ? *)"
